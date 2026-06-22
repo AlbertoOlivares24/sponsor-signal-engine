@@ -1,0 +1,6 @@
+name,domain,industry,size,region,tags
+NVIDIA,nvidia.com,AI Infrastructure,enterprise,US,"gpu, ai, developer"
+Waymo,waymo.com,Autonomous Vehicles,enterprise,Miami,"robotics, ai, mobility"
+Florida Power & Light,fpl.com,Energy,enterprise,Florida,"energy, infrastructure, local"
+Microsoft,microsoft.com,Cloud and Developer Platforms,enterprise,US,"cloud, developer, ai"
+Kaseya,kaseya.com,IT Management Software,enterprise,Miami,"software, cybersecurity, local"

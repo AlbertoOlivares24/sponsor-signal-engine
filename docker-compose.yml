@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: sponsor_signals
+    ports:
+      - "5432:5432"
+    volumes:
+      - sponsor-signal-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d sponsor_signals"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  sponsor-signal-postgres:

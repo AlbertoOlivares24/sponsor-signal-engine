@@ -1,0 +1,36 @@
+{
+  "name": "sponsor-signal-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:up": "docker compose up -d postgres",
+    "test": "vitest run",
+    "type-check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "demo:local": "docker compose up -d --wait postgres && npm run demo && npm run serve",
+    "migrate": "npm run build --silent && node dist/src/cli.js migrate",
+    "import": "npm run build --silent && node dist/src/cli.js import",
+    "enrich": "npm run build --silent && node dist/src/cli.js enrich",
+    "score": "npm run build --silent && node dist/src/cli.js score",
+    "notes": "npm run build --silent && node dist/src/cli.js notes",
+    "approve-note": "npm run build --silent && node dist/src/cli.js approve-note",
+    "reject-note": "npm run build --silent && node dist/src/cli.js reject-note",
+    "metrics": "npm run build --silent && node dist/src/cli.js metrics",
+    "serve": "npm run build --silent && node dist/src/cli.js serve",
+    "demo": "npm run build --silent && node dist/src/cli.js demo",
+    "export:crm": "npm run build --silent && node dist/src/cli.js export-crm"
+  },
+  "dependencies": {
+    "pg": "^8.16.0"
+  },
+  "overrides": {
+    "esbuild": "0.27.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.1",
+    "@types/pg": "^8.15.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

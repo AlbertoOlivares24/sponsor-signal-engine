@@ -1,0 +1,6 @@
+domain,kind,title,evidence,source,url,confidence
+nvidia.com,hiring_page,Internships and new college grads,NVIDIA lists internships new college graduate roles CUDA AI and developer platform work.,manual,https://www.nvidia.com/en-us/about-nvidia/careers/,0.94
+waymo.com,manual_note,Student robotics workshop angle,Waymo could support student builders through a technical mobility workshop connected to autonomy robotics and AI.,manual,,1
+fpl.com,manual_note,Florida infrastructure and STEM education angle,FPL has a Florida infrastructure presence and can connect energy technology grid resilience to local student programs.,manual,https://www.fpl.com/,0.82
+microsoft.com,career_program,Student and developer platform fit,Microsoft has student programs cloud developer platforms and AI tools that map directly to hackathon builders.,manual,https://careers.microsoft.com/students,0.9
+kaseya.com,manual_note,Miami software employer angle,Kaseya is a Miami software company with cybersecurity and IT management hiring relevance for South Florida technical students.,manual,https://www.kaseya.com/careers/,0.86
